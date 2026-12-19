@@ -15,6 +15,13 @@
 
 ---
 
+<details>
+<summary><strong>Quick check · Will a gate-level netlist look like the original RTL?</strong></summary>
+
+Usually no. Synthesis can simplify expressions and map them to library cells. Apply the same input sequence to both designs and compare the outputs at the expected sampling points. A matching waveform covers the cases you tested.
+
+</details>
+
 ## Overview
 
 This repository presents the complete implementation of RTL design and synthesis flow as part of the **VSD FPGA Internship Screening Program**.
